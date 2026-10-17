@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ab63a4c7c3993cf489c647c147a7279b
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - sunLight: {instanceID: 0}
+  - nightSkybox: {fileID: 2100000, guid: 63907ab82ba93f94f843650da3bebb5e, type: 2}
+  - daySkybox: {fileID: 2100000, guid: d5fc3a4506f39804780ff83f2eeeaa95, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

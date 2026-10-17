@@ -1,0 +1,22 @@
+:root {
+    --c-bg-dark: rgba(7, 9, 12, 1);
+
+    --c-panel: rgba(255, 255, 255, 0.06);
+    --c-panel-strong: rgba(0, 0, 0, 0.35);
+
+    --c-border: rgba(255, 255, 255, 0.14);
+    --c-border-soft: rgba(255, 255, 255, 0.10);
+
+    --c-text-main: rgba(255, 255, 255, 0.95);
+    --c-text-soft: rgba(255, 255, 255, 0.72);
+    --c-text-dim: rgba(255, 255, 255, 0.55);
+
+    --c-accent-blue: rgba(120, 200, 255, 0.95);
+    --c-accent-gold: rgba(255, 225, 160, 0.75);
+
+    --radius-lg: 22px;
+    --radius-md: 14px;
+
+    --pad-lg: 22px;
+    --pad-md: 14px;
+}

@@ -1,0 +1,50 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/USS/Core/GlobalStyles.uss" />
+
+    <ui:VisualElement name="LoadingScreen" class="screen"
+        style="background-image: url(&quot;project://database/Assets/UI/Backgrounds/bg_loading1.png&quot;);
+               background-size: cover;
+               background-position: center;">
+
+        <ui:VisualElement name="LoadingCard"
+            class="loading-card col"
+            style="
+                position: absolute;
+                left: 50%;
+                bottom: 18%;
+                translate: -50% 0;
+
+                width: 980px;
+                max-width: 94%;
+
+                padding-left: 28px;
+                padding-right: 28px;
+                padding-top: 22px;
+                padding-bottom: 22px;
+
+                border-radius: 18px;
+            ">
+
+            <ui:Label name="lblLoadingTitle"
+                      text="Loading"
+                      class="title"
+                      style="font-size: 24px; margin-bottom: 6px;" />
+
+            <ui:Label name="progressLabel"
+                      text="Loading... 0%"
+                      class="subtitle"
+                      style="margin-bottom: 10px;" />
+
+            <ui:VisualElement name="progressWrap"
+                              class="glass-panel"
+                              style="height: 12px; border-radius: 12px; overflow: hidden;">
+                <ui:VisualElement name="progressBarFill"
+                                  style="height: 12px; width: 0%; background-color: rgba(255,255,255,0.65);" />
+            </ui:VisualElement>
+
+        </ui:VisualElement>
+
+        <ui:VisualElement name="fadeRoot" class="fade-overlay fade-off" picking-mode="Ignore" />
+
+    </ui:VisualElement>
+</ui:UXML>

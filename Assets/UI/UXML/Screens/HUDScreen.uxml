@@ -1,0 +1,71 @@
+﻿<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/USS/Core/GlobalStyles.uss" />
+
+    <ui:VisualElement name="HUDScreen" class="screen">
+
+        <ui:Button name="btnOrbsBox" class="hudOrbsBox">
+            <ui:Label name="lblOrbs" text="Light Orbs: 0/5" class="hudOrbsText" />
+        </ui:Button>
+
+        <ui:VisualElement name="hudTopRight" class="hudTopRight">
+            <ui:Button name="btnPauseIcon" class="icon-btn pause-icon">
+                <ui:VisualElement name="hamburger" class="hamburger" picking-mode="Ignore">
+                    <ui:VisualElement name="line1" class="hamburger-line" picking-mode="Ignore" />
+                    <ui:VisualElement name="line2" class="hamburger-line" picking-mode="Ignore" />
+                    <ui:VisualElement name="line3" class="hamburger-line" picking-mode="Ignore" />
+                </ui:VisualElement>
+            </ui:Button>
+        </ui:VisualElement>
+
+        <ui:Label name="lblPrompt" text="Press E to interact" class="promptBottom hidden" picking-mode="Ignore" />
+
+        <ui:VisualElement name="toastRoot" class="toast-root toast-hide" picking-mode="Ignore">
+            <ui:VisualElement name="toastCard" class="glass-panel toast-card">
+                <ui:Label name="lblToast" text="Saved." class="text-soft toast-text" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement name="fadeRoot" class="fade-overlay fade-off" picking-mode="Ignore" />
+
+        <ui:VisualElement name="pauseRoot" class="pause-overlay hidden">
+            <ui:VisualElement name="pausePopup" class="popup glass-panel col">
+
+                <ui:VisualElement name="pauseHeader" class="pauseHeader">
+                    <ui:VisualElement name="pauseHeaderSpacer" class="pauseHeaderSpacer" picking-mode="Ignore" />
+                    <ui:Button name="btnPauseClose" text="✕" class="icon-btn close-btn" />
+                </ui:VisualElement>
+
+                <ui:VisualElement name="pauseMainRoot" class="col">
+                    <ui:Label name="lblPaused" text="Paused" class="title pause-title" style="font-size: 22px;" />
+                    <ui:VisualElement name="pauseAccent" class="accent-line" />
+                    <ui:Button name="btnResume" text="Resume" class="btn btn-primary" />
+                    <ui:Button name="btnPauseSettings" text="Settings" class="btn" />
+                    <ui:Button name="btnMainMenu" text="Main Menu" class="btn" />
+                    <ui:Label name="lblPauseHint" text="ESC to resume" class="footer-note" />
+                </ui:VisualElement>
+
+                <ui:VisualElement name="pauseSettingsRoot" class="col" style="display: none;">
+                    <ui:Label name="lblSettings" text="Settings" class="title pause-title" style="font-size: 22px;" />
+                    <ui:VisualElement name="settingsAccent" class="accent-line" />
+
+                    <ui:VisualElement name="musicRow" class="settingRow">
+                        <ui:Label name="lblMusic" text="Music" class="subtitle settingLabel" />
+                        <ui:Label name="lblMusicPct" text="80%" class="subtitle settingPct" />
+                    </ui:VisualElement>
+                    <ui:Slider name="sldMusic" low-value="0" high-value="1" value="0.8" />
+
+                    <ui:VisualElement name="sfxRow" class="settingRow">
+                        <ui:Label name="lblSfx" text="SFX" class="subtitle settingLabel" />
+                        <ui:Label name="lblSfxPct" text="80%" class="subtitle settingPct" />
+                    </ui:VisualElement>
+                    <ui:Slider name="sldSfx" low-value="0" high-value="1" value="0.8" />
+
+                    <ui:Button name="btnSettingsBack" text="Back" class="btn btn-primary" />
+                    <ui:Label name="lblSettingsHint" text="Settings are saved automatically" class="footer-note" />
+                </ui:VisualElement>
+
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,34 @@
+.screen {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.center {
+    justify-content: center;
+    align-items: center;
+}
+
+.row { flex-direction: row; }
+.col { flex-direction: column; }
+
+.hidden { display: none; }
+
+.text-soft { color: var(--c-text-soft); }
+.text-dim { color: var(--c-text-dim); }
+
+.bg-dark { background-color: var(--c-bg-dark); }
+
+.vignette {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0,0,0,0.35);
+}
+
+Label { color: var(--c-text-main); }
+Button { color: var(--c-text-main); }

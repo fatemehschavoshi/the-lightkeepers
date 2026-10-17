@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/USS/Core/GlobalStyles.uss" />
+
+    <ui:VisualElement name="UpdateScreen" class="screen update-screen"
+        style="
+            background-image: url(&quot;project://database/Assets/UI/Backgrounds/bg_mainmenu.png&quot;);
+            background-size: cover;
+            background-position: center;
+        ">
+
+        <ui:VisualElement name="Vignette" class="vignette" />
+
+        <ui:VisualElement name="CenterWrap" class="screen center">
+
+            <ui:VisualElement name="UpdateCard" class="glass-panel update-card col">
+
+                <ui:VisualElement name="HeaderRow" class="row update-header">
+                    <ui:Label name="lblTitle" text="Update Required" class="title update-title" />
+                    <ui:Button name="btnClose" text="×" class="icon-btn close-btn" />
+                </ui:VisualElement>
+
+                <ui:VisualElement name="Accent" class="accent-line update-accent" />
+
+                <ui:Label name="lblMessage"
+                          text="To continue to the next stage, you need to update the game."
+                          class="subtitle update-message" />
+
+                <ui:VisualElement name="InfoRow" class="glass-panel update-info row">
+                    <ui:Label name="lblInfoLeft" text="Current Build: v0.1 (Prototype)" class="subtitle update-info-left" />
+                    <ui:Label name="lblInfoRight" text="Next Content: Stage 3+" class="subtitle update-info-right" />
+                </ui:VisualElement>
+
+                <ui:VisualElement name="ButtonRow" class="col update-buttons">
+                    <ui:Button name="btnDownload" text="Download Update" class="btn btn-primary" />
+                    <ui:Button name="btnMainMenu" text="Back to Main Menu" class="btn" />
+                </ui:VisualElement>
+
+                <ui:Label name="lblFooter"
+                          text="Tip: If Download is not available, check again later."
+                          class="footer-note update-footer" />
+
+            </ui:VisualElement>
+
+        </ui:VisualElement>
+
+        <ui:VisualElement name="fadeRoot" class="fade-overlay fade-off" picking-mode="Ignore" />
+    </ui:VisualElement>
+</ui:UXML>

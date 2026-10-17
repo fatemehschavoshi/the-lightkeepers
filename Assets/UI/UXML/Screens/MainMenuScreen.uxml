@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/USS/Core/GlobalStyles.uss" />
+
+    <ui:VisualElement name="MainMenuScreen" class="screen bg-mainmenu">
+        <ui:VisualElement name="Vignette" class="vignette" />
+
+        <ui:VisualElement name="CenterWrap" class="screen center">
+            <ui:VisualElement name="MenuCard" class="glass-panel menu-card col menu-enter-from">
+                <ui:Label name="lblTitle" text="The Lightkeepers" class="title menu-title" />
+                <ui:Label name="lblSubtitle" text="You wake on a silent island. Each orb you find brings the world back to life." class="subtitle" />
+                <ui:VisualElement name="Accent" class="accent-line" />
+
+                <ui:Button name="btnStart" text="Start Game" class="btn btn-primary menu-btn" />
+                <ui:Button name="btnSettings" text="Settings" class="btn menu-btn" />
+                <ui:Button name="btnQuit" text="Quit" class="btn menu-btn" />
+
+                <ui:Label name="lblFooter" text="v0.1  |  Build: Prototype" class="footer-note" />
+
+                <ui:VisualElement name="IconBar" class="icon-bar row">
+                    <ui:Button name="iconGift" text="🎁" class="icon-btn icon-btn-sm" />
+                    <ui:Button name="iconGear" text="⚙" class="icon-btn icon-btn-sm" />
+                    <ui:Button name="iconShop" text="🛒" class="icon-btn icon-btn-sm" />
+                    <ui:Button name="iconInfo" text="ⓘ" class="icon-btn icon-btn-sm" />
+                    <ui:Button name="iconHelp" text="❓" class="icon-btn icon-btn-sm" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement name="settingsRoot" class="settings-overlay hidden" style="display: none;">
+            <ui:VisualElement name="settingsPopup" class="glass-panel settings-popup col">
+                <ui:VisualElement name="settingsHeader" class="settings-header row">
+                    <ui:Label name="lblSettingsTitle" text="Settings" class="title settings-title" />
+                    <ui:Button name="btnCloseSettings" text="×" class="icon-btn close-btn" />
+                </ui:VisualElement>
+
+                <ui:VisualElement name="Accent2" class="accent-line" />
+
+                <ui:VisualElement name="volumeRow" class="settingRow row" style="margin-top: 2px;">
+                    <ui:Label name="lblVolume" text="Volume" class="subtitle settingLabel" />
+                    <ui:Label name="lblVolumeValue" text="80%" class="subtitle settingPct" />
+                </ui:VisualElement>
+                <ui:Slider name="sldVolume" low-value="0" high-value="1" value="0.8" />
+
+                <ui:VisualElement name="qualityRow" class="col" style="margin-top: 12px;">
+                    <ui:Label name="lblQuality" text="Quality" class="subtitle" />
+                    <ui:DropdownField name="ddlQuality" />
+                </ui:VisualElement>
+
+                <ui:Button name="btnApplySettings" text="Apply" class="btn btn-primary" style="margin-top: 14px;" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement name="connRoot" class="settings-overlay hidden" style="display: none;">
+            <ui:VisualElement name="connPopup" class="glass-panel settings-popup col">
+
+                <ui:VisualElement name="connHeader" class="settings-header row">
+                    <ui:VisualElement name="connHeaderSpacer" style="flex-grow: 1;" />
+                    <ui:Button name="btnCloseConn" text="×" class="icon-btn close-btn" />
+                </ui:VisualElement>
+
+                <ui:Label name="lblConnTitle" text="Connection Error" class="title settings-title conn-title-center" />
+
+                <ui:VisualElement name="connAccent" class="accent-line" />
+
+                <ui:Label name="lblConnMsg"
+                          text="Check your internet connection."
+                          class="subtitle conn-msg-center" />
+
+                <ui:VisualElement name="connButtons" class="col" style="margin-top: 6px;">
+                    <ui:Button name="btnConnOk" text="OK" class="btn btn-primary" />
+                </ui:VisualElement>
+
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+
+
+        <ui:VisualElement name="fadeRoot" class="fade-overlay fade-off" />
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,15 @@
+﻿<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/USS/Core/GlobalStyles.uss" />
+
+    <ui:VisualElement name="SplashScreen" class="screen splash-root">
+        <ui:VisualElement name="SplashBg" class="splash-bg" />
+
+        <ui:VisualElement name="SplashVignette" class="splash-vignette" />
+
+        <ui:VisualElement name="SplashContent" class="splash-content">
+            <ui:Label name="lblHint" text="Press any key to continue" class="splash-hint" />
+        </ui:VisualElement>
+
+        <ui:VisualElement name="FadeOverlay" class="fade-overlay" />
+    </ui:VisualElement>
+</ui:UXML>
